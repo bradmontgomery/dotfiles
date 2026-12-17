@@ -144,6 +144,7 @@ call plug#end()
 " vim-airline theme.
 "let g:airline_theme='molokai'
 let g:airline_theme='distinguished'
+let g:airline_powerline_fonts=1
 
 " Syntastic configuration (deprecated in favor of language-specific linters)
 " Commented out - use flake8, black, and eslint directly instead
