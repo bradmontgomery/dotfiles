@@ -19,7 +19,8 @@ dotfiles/
 ├── dev/        # .pypirc, .isort.cfg, .node-version, .psqlrc
 ├── ruby/       # .irbrc, .gemrc, .rspec
 ├── misc/       # .hgrc
-├── claude/     # settings.json → ~/.claude/settings.json (global Claude Code settings)
+├── claude/     # agents/ (subagent definitions; install.sh does not link them)
+├── opencode/   # opencode.json → ~/.config/opencode/opencode.json
 ├── install.sh  # creates symlinks to $HOME
 └── Makefile    # install/uninstall targets
 ```
