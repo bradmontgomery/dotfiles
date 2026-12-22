@@ -30,3 +30,7 @@ source "$HOME/.aliases"
 source "$HOME/.functions"
 
 . "$HOME/.cargo/env"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/brad/.local/bin:$PATH"

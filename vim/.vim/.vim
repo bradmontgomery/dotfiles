@@ -1,1 +1,1 @@
-/home/brad/dotfiles/vim/.vim
+/Users/brad/dotfiles/vim/.vim

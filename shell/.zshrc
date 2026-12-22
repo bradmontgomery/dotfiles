@@ -107,3 +107,7 @@ complete -o nospace -C /usr/bin/terraform terraform
 if [[ -d "${HOME}/.opencode/bin" ]]; then
     export PATH="${HOME}/.opencode/bin:$PATH"
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/brad/.local/bin:$PATH"
