@@ -27,7 +27,7 @@ dotfiles/
 
 ## Key facts
 
-- Shell: zsh with oh-my-zsh (robbyrussell theme), direnv, NVM/FNM
+- Shell: zsh with oh-my-zsh (robbyrussell theme), direnv, fnm
 - Editor: vim (with vim-plug plugins), gvim for GUI
 - Languages used: Python, Go, Node.js, Rust, Ruby, .NET
 - Platform: primarily WSL2; also macOS and Linux
@@ -78,7 +78,7 @@ dotfiles/
 - `timerequest <url>` — detailed curl timing breakdown
 - `dependablast` — delete all remote dependabot branches
 - `ado_repos <project>` — list Azure DevOps repos (requires `$ADO_TOKEN`)
-- `start <path>` — WSL: open Windows Explorer at path
+- `start <path>` — WSL: open Windows Explorer at path (in `shell/.functions.wsl`)
 
 ## Testing changes
 
